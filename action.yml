@@ -9,7 +9,7 @@ inputs:
   uv-version:
     description: "Version of uv to install"
     required: false
-    default: "0.5.7"
+    default: "0.8.7"
 
 runs:
   using: "composite"
@@ -19,7 +19,6 @@ runs:
       with:
         version: ${{ inputs.uv-version }}
         enable-cache: true
-        cache-dependency-glob: "requirements/**.txt"
 
     - name: Set up Python
       uses: actions/setup-python@v5
